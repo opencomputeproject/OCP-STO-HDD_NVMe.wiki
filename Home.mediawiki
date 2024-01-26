@@ -1,0 +1,80 @@
+[[File:OCP-storage-v1-17a3x.png|right]]
+==Welcome==
+
+Welcome to the OCP NVMe Workstream under the Storage Project.
+
+This Workstream is open to the public and we welcome all those who would like to be involved. The OCP Storage committee focuses on creating specifications and Software that drive open innovation in hardware to enable new storage applications and provide users greater efficiency and value.
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+
+==Documents==
+
+* [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/66e6c43911218fa1ed171a7c62742243f11f665c.pdf Storage Project Charter]
+*[https://docs.google.com/document/d/1BPXQHwl3dqDyLWTh8ScQ9vmSyzkvYm4I-qA19wBORio/edit Workstream Charter (Draft)]
+
+*[https://docs.google.com/document/d/1wLC0OuQcKjonWYpsXvJnDrPZJGD5BkLs_jVIfnjOg1c/edit NVMe Doc & Meeting Minutes]
+
+*[https://drive.google.com/file/d/1FIlw3iloXOLgYkd3eGDnqYRx1ORr5EtX/view?usp=sharing NVMe HDD 1H 2021 Survey results]
+
+*OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
+
+==Project Leadership==
+
+'''Incubation Committee Representative'''
+*[mailto:jason.adrian@ocproject.net Jason Adrian] (Microsoft)
+
+'''Project Leads'''
+*[mailto:dave.landsman@wdc.com Dave Landsman] (Western Digital)
+*[mailto:amber.huffman@ocproject.net Amber Huffman] (Google)
+
+'''Workstream Leadership'''
+*TBD
+
+==Get Involved==
+
+*[mailto:OCP-Storage-NVMeHDD@OCP-All.groups.io Email Mailing List], [https://ocp-all.groups.io/g/OCP-Storage-NVMeHDD Subscribe]
+*[http://opencompute.org/projects/storage/ OCP website]
+*[http://opencompute.org/projects/projects-calendar/ OCP Calendar]
+
+OCP-Storage-NVMeHDD@OCP-All.groups.io
+
+==In Person Meetings==
+
+Please visit the [https://www.opencompute.org/projects/storage Storage] or [https://www.opencompute.org/events/past-events Past Events ] page on the OCP website to view the presentations and recording from past workshops.
+
+=Past Events=
+
+==Recordings from Past Calls==
+*March 2, 2023[https://www.youtube.com/watch?v=_noLBwtOdfo Recording]
+*Feb 16, 2023 [https://www.youtube.com/watch?v=5BBbXw_u9jo Recording]
+*Feb 2, 2023 [https://www.youtube.com/watch?v=XNwEGCl6W3g Recording]
+*Jan 19, 2023 [https://www.youtube.com/watch?v=rWRJCTJShNQ Recording]
+*Dec 1, 2022 [https://www.youtube.com/watch?v=_inrsHMgBY0 Recording]
+*May 19th, 2022 [https://www.youtube.com/watch?v=MUi4iBur3So Recording]
+*May 5th, 2022 [https://www.youtube.com/watch?v=nz2W8TV2b34 Recording]
+*April 28th, 2022 [https://www.youtube.com/watch?v=eMEsekVygSY Recording]
+*April 21st, 2022 [https://www.youtube.com/watch?v=aEGZRATHRe4 Recording]
+*April 7th, 2022 [https://www.youtube.com/watch?v=SivDx9BHcj4 Recording]
+*March 3rd, 2022 [https://www.youtube.com/watch?v=G8-f1x2fm-0 Recording] [https://docs.google.com/presentation/d/1wAQQpBV9wLxZmxjbYJS1-K8B26cR8YlE/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+*[https://www.youtube.com/watch?v=JYcTlga3llE February 3rd, 2022]
+*[https://www.youtube.com/watch?v=UHxVRic059Y January 20th, 2022]
+*[https://www.youtube.com/watch?v=mumaGArsszI January 6th, 2022]
+*[https://www.youtube.com/watch?v=UYF6WkqDboU December 2nd, 2021]
+*November 18th, 2021 [https://www.youtube.com/watch?v=5Rrzk6K7rZc Recording] [https://drive.google.com/file/d/1fQNeEmDNOFNs1qm661zimFY4OxiuH2TG/view?usp=sharing Slides]
+*[https://www.youtube.com/watch?v=mumXkD61AVo October 21st, 2021]
+*[https://www.youtube.com/watch?v=NOLYAMK7w3M October 7th, 2021]
+*[https://www.youtube.com/watch?v=d8Gi16zR2ZU September 16th, 2021 Call Recording]
+*[https://www.youtube.com/watch?v=f2Nf1Au1McA September 2nd, 2021 Call Recording]
+*[https://www.youtube.com/watch?v=HYnnUH51cZQ July 15th, 2021 Call Recording]
+*[https://www.youtube.com/watch?v=zPIddz1lElI July 1st, 2021 Call Recording]
+*[https://www.youtube.com/watch?v=yF8sNYFQi88 June 17th, 2021 Call Recording]
+*[https://www.youtube.com/watch?v=LokBvSU3lQ4. June 3rd 2021 Call Recording], [https://drive.google.com/file/d/1FIlw3iloXOLgYkd3eGDnqYRx1ORr5EtX/view?usp=sharing NVMe HDD 1H 2021 Survey results]
+*May 7th, 2021 [https://www.youtube.com/watch?v=M4E3JY60b2k Recording]
+*April 15th, 2021 [https://www.youtube.com/watch?v=xB_3WSR8Els Recording]
+*March 18th, 2021 [https://www.youtube.com/watch?v=Vzn_tG5pfOs Recording]
+*March 4th, 2021 [https://www.youtube.com/watch?v=rS5klbVe7I4 Recording] [https://drive.google.com/file/d/1q6RquMrFpbtxaZX5u0w0HIY5pnOfUxjH/view?usp=sharing Presentation (NVMe HDD PCIe Generation Considerations - Jason Stuhlsatz)]
+*[https://www.youtube.com/watch?v=rrSdE4er8u4 February 18th, 2021]
+*[https://www.youtube.com/watch?v=MH1cp5hWY6M February 4th, 2021] [http://files.opencompute.org/oc/public.php?service=files&t=dfdae90c551e138e14ddd0b63e6d4e09 Presentation (NVMe HDD SpinUp and Power Management - Tim Walker)]
+*[https://www.youtube.com/watch?v=DjmB7t8q8vA January 21st, 2021]
+*[https://www.youtube.com/watch?v=Kudy9XvqSXM January 7th, 2021]
+*[https://www.youtube.com/watch?v=0hFw2CVmVLA December 17th, 2020]
+*[https://www.youtube.com/watch?v=DZxhiyQ-XYI October 15th, 2020] [https://drive.google.com/drive/folders/1vHiAQm3UJDXTHEIubS9iigXjYqWWcpCh?usp=sharing HDD with acoustic sensors Presentation (Ke Du, Marvell)]
