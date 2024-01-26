@@ -15,7 +15,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 *[https://drive.google.com/file/d/1FIlw3iloXOLgYkd3eGDnqYRx1ORr5EtX/view?usp=sharing NVMe HDD 1H 2021 Survey results]
 
-*OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
+*OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
 ==Project Leadership==
 
